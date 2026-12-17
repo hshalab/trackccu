@@ -672,18 +672,55 @@
     "slug": "bgsi",
     "universeId": "6504986360",
     "placeId": "85896571713843",
-    "name": "[🌌PT2] Bubble Gum Simulator INFINITY",
+    "name": "[🎁GIFT] Bubble Gum Simulator INFINITY",
     "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-    "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n🧊 Part 2 of the Christmas Event is here!\n\n🧊 The Ice Palace has opened! Collect the new Ice Crystal currency!\n🔮 Perform Rebirths to get Dark Shards & get more Upgrades!\n🥚 New Northern Egg! 5+ New Secret Pets....\n🎄 The Christmas Mega Season is here! The strongest Season Pass of all time!\n🍀 4x Secret, Celestial, & Infinity Luck!\n🏆 2x Pass Points, XL Luck, & Boosted Perks!\n🎁 Ice Shrine + Repair Santa's Sleigh!\n💎 Ice Rebirth Shop + Special Egg can be obtained in the Ice Palace!\n⭐ New Icy level Up Pack, Exclusive Pets, & Bundles!\n🌈 New Infinity Pet Added to Houses + 2x House Pet Chance all week!\n😈 Something roars within the palace... the Glacier Guardian awakens next week!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-    "updatedAt": "2026-12-14T05:13:34.585Z",
+    "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
+    "updatedAt": "2026-12-17T18:35:56.169Z",
     "createdAt": "2024-09-02T20:33:13.033Z",
-    "playing": 7914,
-    "visits": 638018158,
-    "favorites": 235354,
+    "playing": 9412,
+    "visits": 639167813,
+    "favorites": 235717,
     "creator": "Rumble Studios"
   },
-  "lastUpdateAt": "2026-12-14T05:13:34.585Z",
-  "queue": [],
+  "lastUpdateAt": "2026-12-17T18:35:56.169Z",
+  "queue": [
+    {
+      "key": "b1acf26dbd586d666f3bdafb",
+      "category": "updates",
+      "item": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎁GIFT] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
+        "updatedAt": "2026-12-17T18:35:56.169Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 9412,
+        "visits": 639167813,
+        "favorites": 235717,
+        "creator": "Rumble Studios",
+        "previousUpdatedAt": "2026-12-14T05:13:34.585Z",
+        "previousName": "[🌌PT2] Bubble Gum Simulator INFINITY"
+      },
+      "detectedAt": "2026-12-17T18:42:52.423Z",
+      "status": "pending",
+      "game": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎁GIFT] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
+        "updatedAt": "2026-12-17T18:35:56.169Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 9412,
+        "visits": 639167813,
+        "favorites": 235717,
+        "creator": "Rumble Studios"
+      }
+    }
+  ],
   "delivered": [
     "5e1443b3453f4477a0805fb5",
     "6b06b24171592b76799452e7",
@@ -703,5 +740,5 @@
     "91a98da11f38808a7940cf85",
     "6dd05bab45aa704e680d7579"
   ],
-  "checkedAt": "2026-12-17T13:51:02.658Z"
+  "checkedAt": "2026-12-17T18:42:52.087Z"
 }
