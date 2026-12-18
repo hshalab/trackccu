@@ -683,44 +683,7 @@
     "creator": "Rumble Studios"
   },
   "lastUpdateAt": "2026-12-18T20:20:31.408Z",
-  "queue": [
-    {
-      "key": "72f770b6825434d06ab2add4",
-      "category": "updates",
-      "item": {
-        "slug": "bgsi",
-        "universeId": "6504986360",
-        "placeId": "85896571713843",
-        "name": "[🎁GIFT] Bubble Gum Simulator INFINITY",
-        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-        "updatedAt": "2026-12-18T20:20:31.408Z",
-        "createdAt": "2024-09-02T20:33:13.033Z",
-        "playing": 10383,
-        "visits": 639877786,
-        "favorites": 236115,
-        "creator": "Rumble Studios",
-        "previousUpdatedAt": "2026-12-17T18:35:56.169Z",
-        "previousName": "[🎁GIFT] Bubble Gum Simulator INFINITY"
-      },
-      "detectedAt": "2026-12-18T22:16:04.747Z",
-      "status": "sending",
-      "game": {
-        "slug": "bgsi",
-        "universeId": "6504986360",
-        "placeId": "85896571713843",
-        "name": "[🎁GIFT] Bubble Gum Simulator INFINITY",
-        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-        "updatedAt": "2026-12-18T20:20:31.408Z",
-        "createdAt": "2024-09-02T20:33:13.033Z",
-        "playing": 10383,
-        "visits": 639877786,
-        "favorites": 236115,
-        "creator": "Rumble Studios"
-      }
-    }
-  ],
+  "queue": [],
   "delivered": [
     "5e1443b3453f4477a0805fb5",
     "6b06b24171592b76799452e7",
@@ -739,7 +702,8 @@
     "359af42304f32b1449b68e49",
     "91a98da11f38808a7940cf85",
     "6dd05bab45aa704e680d7579",
-    "b1acf26dbd586d666f3bdafb"
+    "b1acf26dbd586d666f3bdafb",
+    "72f770b6825434d06ab2add4"
   ],
   "checkedAt": "2026-12-18T22:16:04.025Z"
 }
