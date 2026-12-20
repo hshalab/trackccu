@@ -713,7 +713,7 @@
         "previousName": "[⚔️BOSS] Bubble Gum Simulator INFINITY"
       },
       "detectedAt": "2026-12-20T07:10:23.499Z",
-      "status": "pending",
+      "status": "sending",
       "game": {
         "slug": "bgsi",
         "universeId": "6504986360",
