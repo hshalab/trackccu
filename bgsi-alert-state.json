@@ -702,188 +702,7 @@
     "creator": "Rumble Studios"
   },
   "lastUpdateAt": "2026-12-21T06:21:05.39Z",
-  "queue": [
-    {
-      "key": "a6d38255f38f5c6aededced2",
-      "category": "products",
-      "item": {
-        "id": "3749879458",
-        "name": "Peppermint OwOlord",
-        "description": "",
-        "price": 499,
-        "isForSale": true,
-        "created": "2026-12-22T08:26:57.404Z",
-        "updated": "2026-12-22T08:26:57.452Z",
-        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
-      },
-      "detectedAt": "2026-12-22T15:57:29.388Z",
-      "status": "sending",
-      "game": {
-        "slug": "bgsi",
-        "universeId": "6504986360",
-        "placeId": "85896571713843",
-        "name": "[⚔️BOSS] Bubble Gum Simulator INFINITY",
-        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-        "updatedAt": "2026-12-21T06:21:05.39Z",
-        "createdAt": "2024-09-02T20:33:13.033Z",
-        "playing": 8273,
-        "visits": 641757232,
-        "favorites": 239997,
-        "creator": "Rumble Studios"
-      }
-    },
-    {
-      "key": "428b8a414844385da2544fb9",
-      "category": "products",
-      "item": {
-        "id": "3749879504",
-        "name": "Mythic Peppermint OwOlord",
-        "description": "",
-        "price": 799,
-        "isForSale": true,
-        "created": "2026-12-22T08:27:05.909Z",
-        "updated": "2026-12-22T08:27:05.955Z",
-        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
-      },
-      "detectedAt": "2026-12-22T15:57:29.388Z",
-      "status": "sending",
-      "game": {
-        "slug": "bgsi",
-        "universeId": "6504986360",
-        "placeId": "85896571713843",
-        "name": "[⚔️BOSS] Bubble Gum Simulator INFINITY",
-        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-        "updatedAt": "2026-12-21T06:21:05.39Z",
-        "createdAt": "2024-09-02T20:33:13.033Z",
-        "playing": 8273,
-        "visits": 641757232,
-        "favorites": 239997,
-        "creator": "Rumble Studios"
-      }
-    },
-    {
-      "key": "a28ac2065e67d0a1803f01f8",
-      "category": "products",
-      "item": {
-        "id": "3749879639",
-        "name": "Mythic Santa Koi",
-        "description": "",
-        "price": 1299,
-        "isForSale": true,
-        "created": "2026-12-22T08:27:40.866Z",
-        "updated": "2026-12-22T08:27:40.912Z",
-        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
-      },
-      "detectedAt": "2026-12-22T15:57:29.388Z",
-      "status": "sending",
-      "game": {
-        "slug": "bgsi",
-        "universeId": "6504986360",
-        "placeId": "85896571713843",
-        "name": "[⚔️BOSS] Bubble Gum Simulator INFINITY",
-        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-        "updatedAt": "2026-12-21T06:21:05.39Z",
-        "createdAt": "2024-09-02T20:33:13.033Z",
-        "playing": 8273,
-        "visits": 641757232,
-        "favorites": 239997,
-        "creator": "Rumble Studios"
-      }
-    },
-    {
-      "key": "be43c79132ba38e1ca48454f",
-      "category": "products",
-      "item": {
-        "id": "3749879553",
-        "name": "XL Peppermint OwOlord",
-        "description": "",
-        "price": 1199,
-        "isForSale": true,
-        "created": "2026-12-22T08:27:15.656Z",
-        "updated": "2026-12-22T08:27:15.703Z",
-        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
-      },
-      "detectedAt": "2026-12-22T15:57:29.388Z",
-      "status": "sending",
-      "game": {
-        "slug": "bgsi",
-        "universeId": "6504986360",
-        "placeId": "85896571713843",
-        "name": "[⚔️BOSS] Bubble Gum Simulator INFINITY",
-        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-        "updatedAt": "2026-12-21T06:21:05.39Z",
-        "createdAt": "2024-09-02T20:33:13.033Z",
-        "playing": 8273,
-        "visits": 641757232,
-        "favorites": 239997,
-        "creator": "Rumble Studios"
-      }
-    },
-    {
-      "key": "4924440ac89f38900cc0604a",
-      "category": "products",
-      "item": {
-        "id": "3749879614",
-        "name": "Santa Koi",
-        "description": "this is a festfinity pet ",
-        "price": 899,
-        "isForSale": true,
-        "created": "2026-12-22T08:27:32.914Z",
-        "updated": "2026-12-22T08:27:32.961Z",
-        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
-      },
-      "detectedAt": "2026-12-22T15:57:29.388Z",
-      "status": "sending",
-      "game": {
-        "slug": "bgsi",
-        "universeId": "6504986360",
-        "placeId": "85896571713843",
-        "name": "[⚔️BOSS] Bubble Gum Simulator INFINITY",
-        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-        "updatedAt": "2026-12-21T06:21:05.39Z",
-        "createdAt": "2024-09-02T20:33:13.033Z",
-        "playing": 8273,
-        "visits": 641757232,
-        "favorites": 239997,
-        "creator": "Rumble Studios"
-      }
-    },
-    {
-      "key": "d33192fcbe59a589a3d7022f",
-      "category": "products",
-      "item": {
-        "id": "3749879684",
-        "name": "XL Santa Koi",
-        "description": "",
-        "price": 1599,
-        "isForSale": true,
-        "created": "2026-12-22T08:27:51.179Z",
-        "updated": "2026-12-22T08:27:51.227Z",
-        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
-      },
-      "detectedAt": "2026-12-22T15:57:29.388Z",
-      "status": "sending",
-      "game": {
-        "slug": "bgsi",
-        "universeId": "6504986360",
-        "placeId": "85896571713843",
-        "name": "[⚔️BOSS] Bubble Gum Simulator INFINITY",
-        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-        "updatedAt": "2026-12-21T06:21:05.39Z",
-        "createdAt": "2024-09-02T20:33:13.033Z",
-        "playing": 8273,
-        "visits": 641757232,
-        "favorites": 239997,
-        "creator": "Rumble Studios"
-      }
-    }
-  ],
+  "queue": [],
   "delivered": [
     "5e1443b3453f4477a0805fb5",
     "6b06b24171592b76799452e7",
@@ -920,7 +739,13 @@
     "b0a5b3fd6f53a1806e8f9cc2",
     "33bebdc429f665523bba50bc",
     "7e39b878faf104abf6a7f99c",
-    "e0c95c0b92c09a89fc65d75f"
+    "e0c95c0b92c09a89fc65d75f",
+    "a6d38255f38f5c6aededced2",
+    "428b8a414844385da2544fb9",
+    "a28ac2065e67d0a1803f01f8",
+    "be43c79132ba38e1ca48454f",
+    "4924440ac89f38900cc0604a",
+    "d33192fcbe59a589a3d7022f"
   ],
   "checkedAt": "2026-12-22T15:57:28.602Z"
 }
