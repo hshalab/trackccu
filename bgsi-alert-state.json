@@ -704,36 +704,6 @@
   "lastUpdateAt": "2026-12-21T06:21:05.39Z",
   "queue": [
     {
-      "key": "e0c95c0b92c09a89fc65d75f",
-      "category": "events",
-      "item": {
-        "id": "900344965654250106",
-        "name": "🎄Christmas Day Event! 🎄",
-        "description": "🎄We're celebrating Christmas Day with a bunch of Special Events!\n\n💎 Every Global Event will be activated, including 2x Infinity Luck!\n🏆 Milestone progress will be DOUBLED until Sunday the 27th!\n🥚 Super Christmas Egg including every Xmas Event Egg Pet will be available for 24 hours! (Excluding Santa Egg)\n🎁 2 New Bundles will be added, Both will feature a Festive Infinity Pet, One will be Fragment themed, one will be Super Elixir themed!\n",
-        "subtitle": "🎄 Special Global Events!",
-        "start": "2026-12-25T19:00:14.691+00:00",
-        "end": "2026-12-27T19:00:14.691+00:00",
-        "category": "newContent",
-        "thumbnailAssetId": 138703209357796
-      },
-      "detectedAt": "2026-12-22T15:57:29.388Z",
-      "status": "sending",
-      "game": {
-        "slug": "bgsi",
-        "universeId": "6504986360",
-        "placeId": "85896571713843",
-        "name": "[⚔️BOSS] Bubble Gum Simulator INFINITY",
-        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-        "updatedAt": "2026-12-21T06:21:05.39Z",
-        "createdAt": "2024-09-02T20:33:13.033Z",
-        "playing": 8273,
-        "visits": 641757232,
-        "favorites": 239997,
-        "creator": "Rumble Studios"
-      }
-    },
-    {
       "key": "a6d38255f38f5c6aededced2",
       "category": "products",
       "item": {
@@ -949,7 +919,8 @@
     "afb40bd19517675e87331711",
     "b0a5b3fd6f53a1806e8f9cc2",
     "33bebdc429f665523bba50bc",
-    "7e39b878faf104abf6a7f99c"
+    "7e39b878faf104abf6a7f99c",
+    "e0c95c0b92c09a89fc65d75f"
   ],
   "checkedAt": "2026-12-22T15:57:28.602Z"
 }
