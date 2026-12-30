@@ -721,7 +721,7 @@
         "thumbnailAssetId": 121493988178279
       },
       "detectedAt": "2026-12-30T08:37:14.620Z",
-      "status": "pending",
+      "status": "sending",
       "game": {
         "slug": "bgsi",
         "universeId": "6504986360",
