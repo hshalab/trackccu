@@ -689,7 +689,13 @@
       "3750975187",
       "3750975333",
       "3750975455",
-      "3756680022"
+      "3756680022",
+      "3758049403",
+      "3758049509",
+      "3758049743",
+      "3758049847",
+      "3758049684",
+      "3758049992"
     ]
   },
   "game": {
@@ -699,15 +705,232 @@
     "name": "[🎅XMAS] Bubble Gum Simulator INFINITY",
     "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
     "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n🎅 New Christmas Island Wonderland Mini Area!\n🏆 2x Milestone Progress is enabled from December 24th - December 27th!\n🥚 2 New Eggs! The Nice List & Naughty List Egg! The Eggs change every 2 hours!\n🏆 Naughty & Nice Egg Leaderboard! Get Coal & Stockings to boost each egg!\n🎄 Wreath Wheel Spin! Get Wreath Spin Tokens from the Christmas Wonderland area!\n🔔 Holiday Bell Shop + Reward Track!\n💎 New Secret Santa Egg + Christmas Giftbox Item in the Omega\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-    "updatedAt": "2026-12-30T22:45:11.957Z",
+    "updatedAt": "2027-01-01T15:57:03.037Z",
     "createdAt": "2024-09-02T20:33:13.033Z",
-    "playing": 5617,
-    "visits": 644683645,
-    "favorites": 240898,
+    "playing": 6130,
+    "visits": 645129141,
+    "favorites": 241080,
     "creator": "Rumble Studios"
   },
-  "lastUpdateAt": "2026-12-30T22:45:11.957Z",
-  "queue": [],
+  "lastUpdateAt": "2027-01-01T15:57:03.037Z",
+  "queue": [
+    {
+      "key": "04bef6d94ff208bc57b638e9",
+      "category": "updates",
+      "item": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎅XMAS] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n🎅 New Christmas Island Wonderland Mini Area!\n🏆 2x Milestone Progress is enabled from December 24th - December 27th!\n🥚 2 New Eggs! The Nice List & Naughty List Egg! The Eggs change every 2 hours!\n🏆 Naughty & Nice Egg Leaderboard! Get Coal & Stockings to boost each egg!\n🎄 Wreath Wheel Spin! Get Wreath Spin Tokens from the Christmas Wonderland area!\n🔔 Holiday Bell Shop + Reward Track!\n💎 New Secret Santa Egg + Christmas Giftbox Item in the Omega\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
+        "updatedAt": "2027-01-01T15:57:03.037Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 6130,
+        "visits": 645129141,
+        "favorites": 241080,
+        "creator": "Rumble Studios",
+        "previousUpdatedAt": "2026-12-30T22:45:11.957Z",
+        "previousName": "[🎅XMAS] Bubble Gum Simulator INFINITY"
+      },
+      "detectedAt": "2027-01-01T18:56:49.506Z",
+      "status": "pending",
+      "game": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎅XMAS] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n🎅 New Christmas Island Wonderland Mini Area!\n🏆 2x Milestone Progress is enabled from December 24th - December 27th!\n🥚 2 New Eggs! The Nice List & Naughty List Egg! The Eggs change every 2 hours!\n🏆 Naughty & Nice Egg Leaderboard! Get Coal & Stockings to boost each egg!\n🎄 Wreath Wheel Spin! Get Wreath Spin Tokens from the Christmas Wonderland area!\n🔔 Holiday Bell Shop + Reward Track!\n💎 New Secret Santa Egg + Christmas Giftbox Item in the Omega\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
+        "updatedAt": "2027-01-01T15:57:03.037Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 6130,
+        "visits": 645129141,
+        "favorites": 241080,
+        "creator": "Rumble Studios"
+      }
+    },
+    {
+      "key": "89395033c24eaef3fccd331d",
+      "category": "products",
+      "item": {
+        "id": "3758049403",
+        "name": "2027 Pufferfish",
+        "description": "",
+        "price": 159,
+        "isForSale": true,
+        "created": "2027-01-01T15:49:44.068Z",
+        "updated": "2027-01-01T15:50:01.266Z",
+        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
+      },
+      "detectedAt": "2027-01-01T18:56:49.506Z",
+      "status": "pending",
+      "game": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎅XMAS] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n🎅 New Christmas Island Wonderland Mini Area!\n🏆 2x Milestone Progress is enabled from December 24th - December 27th!\n🥚 2 New Eggs! The Nice List & Naughty List Egg! The Eggs change every 2 hours!\n🏆 Naughty & Nice Egg Leaderboard! Get Coal & Stockings to boost each egg!\n🎄 Wreath Wheel Spin! Get Wreath Spin Tokens from the Christmas Wonderland area!\n🔔 Holiday Bell Shop + Reward Track!\n💎 New Secret Santa Egg + Christmas Giftbox Item in the Omega\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
+        "updatedAt": "2027-01-01T15:57:03.037Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 6130,
+        "visits": 645129141,
+        "favorites": 241080,
+        "creator": "Rumble Studios"
+      }
+    },
+    {
+      "key": "732f6aa8bb4a373e96e6265b",
+      "category": "products",
+      "item": {
+        "id": "3758049509",
+        "name": "Mythic 2027 Pufferfish",
+        "description": "",
+        "price": 299,
+        "isForSale": true,
+        "created": "2027-01-01T15:49:55.172Z",
+        "updated": "2027-01-01T15:49:55.221Z",
+        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
+      },
+      "detectedAt": "2027-01-01T18:56:49.506Z",
+      "status": "pending",
+      "game": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎅XMAS] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n🎅 New Christmas Island Wonderland Mini Area!\n🏆 2x Milestone Progress is enabled from December 24th - December 27th!\n🥚 2 New Eggs! The Nice List & Naughty List Egg! The Eggs change every 2 hours!\n🏆 Naughty & Nice Egg Leaderboard! Get Coal & Stockings to boost each egg!\n🎄 Wreath Wheel Spin! Get Wreath Spin Tokens from the Christmas Wonderland area!\n🔔 Holiday Bell Shop + Reward Track!\n💎 New Secret Santa Egg + Christmas Giftbox Item in the Omega\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
+        "updatedAt": "2027-01-01T15:57:03.037Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 6130,
+        "visits": 645129141,
+        "favorites": 241080,
+        "creator": "Rumble Studios"
+      }
+    },
+    {
+      "key": "59ccaddb260884a2c69c3b7f",
+      "category": "products",
+      "item": {
+        "id": "3758049743",
+        "name": "2027 Shard",
+        "description": "",
+        "price": 499,
+        "isForSale": true,
+        "created": "2027-01-01T15:50:16.656Z",
+        "updated": "2027-01-01T15:50:16.713Z",
+        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
+      },
+      "detectedAt": "2027-01-01T18:56:49.506Z",
+      "status": "pending",
+      "game": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎅XMAS] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n🎅 New Christmas Island Wonderland Mini Area!\n🏆 2x Milestone Progress is enabled from December 24th - December 27th!\n🥚 2 New Eggs! The Nice List & Naughty List Egg! The Eggs change every 2 hours!\n🏆 Naughty & Nice Egg Leaderboard! Get Coal & Stockings to boost each egg!\n🎄 Wreath Wheel Spin! Get Wreath Spin Tokens from the Christmas Wonderland area!\n🔔 Holiday Bell Shop + Reward Track!\n💎 New Secret Santa Egg + Christmas Giftbox Item in the Omega\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
+        "updatedAt": "2027-01-01T15:57:03.037Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 6130,
+        "visits": 645129141,
+        "favorites": 241080,
+        "creator": "Rumble Studios"
+      }
+    },
+    {
+      "key": "52b9ada8a41f0eebd5c75fe9",
+      "category": "products",
+      "item": {
+        "id": "3758049847",
+        "name": "Mythic 2027 Shard",
+        "description": "",
+        "price": 799,
+        "isForSale": true,
+        "created": "2027-01-01T15:50:27.265Z",
+        "updated": "2027-01-01T15:50:27.314Z",
+        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
+      },
+      "detectedAt": "2027-01-01T18:56:49.506Z",
+      "status": "pending",
+      "game": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎅XMAS] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n🎅 New Christmas Island Wonderland Mini Area!\n🏆 2x Milestone Progress is enabled from December 24th - December 27th!\n🥚 2 New Eggs! The Nice List & Naughty List Egg! The Eggs change every 2 hours!\n🏆 Naughty & Nice Egg Leaderboard! Get Coal & Stockings to boost each egg!\n🎄 Wreath Wheel Spin! Get Wreath Spin Tokens from the Christmas Wonderland area!\n🔔 Holiday Bell Shop + Reward Track!\n💎 New Secret Santa Egg + Christmas Giftbox Item in the Omega\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
+        "updatedAt": "2027-01-01T15:57:03.037Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 6130,
+        "visits": 645129141,
+        "favorites": 241080,
+        "creator": "Rumble Studios"
+      }
+    },
+    {
+      "key": "51e59f785106da1b6882e814",
+      "category": "products",
+      "item": {
+        "id": "3758049684",
+        "name": "XL 2027 Pufferfish",
+        "description": "",
+        "price": 599,
+        "isForSale": true,
+        "created": "2027-01-01T15:50:10.36Z",
+        "updated": "2027-01-01T15:50:10.414Z",
+        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
+      },
+      "detectedAt": "2027-01-01T18:56:49.506Z",
+      "status": "pending",
+      "game": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎅XMAS] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n🎅 New Christmas Island Wonderland Mini Area!\n🏆 2x Milestone Progress is enabled from December 24th - December 27th!\n🥚 2 New Eggs! The Nice List & Naughty List Egg! The Eggs change every 2 hours!\n🏆 Naughty & Nice Egg Leaderboard! Get Coal & Stockings to boost each egg!\n🎄 Wreath Wheel Spin! Get Wreath Spin Tokens from the Christmas Wonderland area!\n🔔 Holiday Bell Shop + Reward Track!\n💎 New Secret Santa Egg + Christmas Giftbox Item in the Omega\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
+        "updatedAt": "2027-01-01T15:57:03.037Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 6130,
+        "visits": 645129141,
+        "favorites": 241080,
+        "creator": "Rumble Studios"
+      }
+    },
+    {
+      "key": "ae16135d73f08268063e5b01",
+      "category": "products",
+      "item": {
+        "id": "3758049992",
+        "name": "XL 2027 Shard",
+        "description": "",
+        "price": 999,
+        "isForSale": true,
+        "created": "2027-01-01T15:50:39.647Z",
+        "updated": "2027-01-01T15:50:39.699Z",
+        "iconUrl": "https://tr.rbxcdn.com/180DAY-52d2d38ba3633310181dd4dd07a3c6e0/150/150/Image/Png/noFilter"
+      },
+      "detectedAt": "2027-01-01T18:56:49.506Z",
+      "status": "pending",
+      "game": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎅XMAS] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!\n🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?\n⭐ Head to The Factory and speak to the Christmas Robot to begin!\n\n🎅 New Christmas Island Wonderland Mini Area!\n🏆 2x Milestone Progress is enabled from December 24th - December 27th!\n🥚 2 New Eggs! The Nice List & Naughty List Egg! The Eggs change every 2 hours!\n🏆 Naughty & Nice Egg Leaderboard! Get Coal & Stockings to boost each egg!\n🎄 Wreath Wheel Spin! Get Wreath Spin Tokens from the Christmas Wonderland area!\n🔔 Holiday Bell Shop + Reward Track!\n💎 New Secret Santa Egg + Christmas Giftbox Item in the Omega\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
+        "updatedAt": "2027-01-01T15:57:03.037Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 6130,
+        "visits": 645129141,
+        "favorites": 241080,
+        "creator": "Rumble Studios"
+      }
+    }
+  ],
   "delivered": [
     "5e1443b3453f4477a0805fb5",
     "6b06b24171592b76799452e7",
@@ -760,5 +983,5 @@
     "238f7c1203dc46ef9c5f9f4c",
     "9e8c549ac0ef2be4205ba47b"
   ],
-  "checkedAt": "2027-01-01T11:25:04.054Z"
+  "checkedAt": "2027-01-01T18:56:49.040Z"
 }
